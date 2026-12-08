@@ -1,0 +1,107 @@
+{
+  "raka": {
+    "ringkasan": "Enam paket tender baru; dua cocok, satu Rakor Dinas Contoh sedang dikejar.",
+    "menunggu": [
+      "Setujui batch email B012 (30 kontak)"
+    ],
+    "angka": [
+      {
+        "label": "Paket baru",
+        "nilai": "6 paket"
+      }
+    ]
+  },
+  "sekar": {
+    "ringkasan": "Tiga kampus contoh membalas penawaran; satu minta sampel.",
+    "menunggu": [
+      "Kirim sampel ke Kampus Contoh?"
+    ],
+    "angka": [
+      {
+        "label": "Calon klien",
+        "nilai": "12 kontak"
+      }
+    ]
+  },
+  "gilang": {
+    "ringkasan": "Brief video Festival Contoh masuk; storyboard awal disiapkan.",
+    "mendesak": [
+      "Tenggat penawaran Festival Contoh besok 10.00"
+    ]
+  },
+  "bima": {
+    "ringkasan": "Sembilan klien contoh ditindaklanjuti; dua siap lanjut ke penawaran."
+  },
+  "riska": {
+    "ringkasan": "212 email dirapikan; dua email phishing ditandai.",
+    "menunggu": [
+      "Periksa draf invoice termin 2"
+    ],
+    "angka": [
+      {
+        "label": "Email dilabel",
+        "nilai": "212 email"
+      }
+    ]
+  },
+  "nadia": {
+    "ringkasan": "Lima invoice dicek; satu tagihan klien contoh lewat jatuh tempo.",
+    "mendesak": [
+      "Tagihan Klien Contoh lewat jatuh tempo"
+    ],
+    "angka": [
+      {
+        "label": "Invoice dicek",
+        "nilai": "5 invoice"
+      }
+    ]
+  },
+  "dimas": {
+    "ringkasan": "Jadwal produksi pekan ini disusun; dua proyek contoh bentrok di hari Kamis.",
+    "menunggu": [
+      "Pilih jadwal pengganti proyek Kamis"
+    ]
+  },
+  "tari": {
+    "ringkasan": "Delapan pesan pelanggan dijawab; satu keluhan perlu keputusan.",
+    "menunggu": [
+      "Putuskan balasan untuk keluhan pelanggan contoh"
+    ],
+    "angka": [
+      {
+        "label": "Pesan dijawab",
+        "nilai": "8 pesan"
+      }
+    ]
+  },
+  "esok": {
+    "ringkasan": "Tiga alternatif konsep Rakor Dinas Contoh selesai.",
+    "menunggu": [
+      "Pilih konsep Rakor Dinas Contoh"
+    ]
+  },
+  "lita": {
+    "ringkasan": "Deck 14 slide Festival Contoh siap ditinjau.",
+    "angka": [
+      {
+        "label": "Desain selesai",
+        "nilai": "4 berkas"
+      }
+    ]
+  },
+  "fajar": {
+    "ringkasan": "Animasi pembuka 15 detik untuk Festival Contoh selesai dirender.",
+    "angka": [
+      {
+        "label": "Video selesai",
+        "nilai": "2 video"
+      }
+    ]
+  },
+  "maya": {
+    "ringkasan": "Naskah tiga konten pekan ini siap; satu menunggu persetujuan gaya bahasa.",
+    "menunggu": [
+      "Setujui gaya bahasa naskah konten ketiga"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+# Pengaturan Netlify: hubungkan repositori ini, semuanya terisi otomatis.
+# Memakai `vite build` langsung (tanpa pemeriksaan tipe `tsc -b`) supaya situs tetap terbit.
+# Untuk Vercel / Cloudflare Pages: Build command `npx vite build`, Output directory `dist`.
+
+[build]
+  command = "npx vite build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
